@@ -1,0 +1,57 @@
+════════════════════════════════════════════════════
+   SORPRESA PARA SAHIAN ✈  — cómo poner las fotos
+════════════════════════════════════════════════════
+
+La página (index.html) ya busca las fotos AQUÍ, en esta
+carpeta "fotos/", por su nombre exacto. Solo tienes que
+copiar tus imágenes con EXACTAMENTE estos nombres
+(en minúsculas y terminadas en .jpg):
+
+  PASE DE ABORDAR
+  ─ pase-foto.jpg .... foto chica de ustedes (vertical, tipo credencial)
+
+  ÁLBUM
+  ─ nosotros.jpg ..... foto grande de ustedes dos (horizontal, 4:3)
+  ─ esc-1.jpg ........ "primer día"        (cuadrada 1:1)
+  ─ esc-2.jpg ........ "la generación"     (cuadrada)
+  ─ esc-3.jpg ........ "noche de examen"   (cuadrada)
+  ─ esc-4.jpg ........ "tú y tus apuntes"  (cuadrada)
+  ─ esc-5.jpg ........ "amigas del alma"   (cuadrada)
+  ─ esc-6.jpg ........ "casi titulada"     (cuadrada)
+  ─ esc-7.jpg ........ "la toga"           (cuadrada)
+  ─ esc-8.jpg ........ "¡lo logró!"        (cuadrada)
+
+TIPS
+• Tienen que ser .jpg. Si las tuyas son .png o .jpeg,
+  renómbralas (o cambia la extensión en index.html).
+• No importa el tamaño exacto: la página recorta sola
+  para que llenen el recuadro. Cuadradas se ven mejor en
+  el álbum.
+• Si falta alguna foto, ese recuadro saldrá en blanco —
+  no rompe nada.
+
+════════════════════════════════════════════════════
+   CÓMO COMPARTÍRSELO (elige uno)
+════════════════════════════════════════════════════
+
+OPCIÓN A — Liga por internet (recomendada)
+  1. Pon tus fotos en esta carpeta "fotos/".
+  2. Sube TODA la carpeta "Sorpresa para Sahian" a:
+       • Netlify Drop (netlify.com/drop) — arrastras la
+         carpeta y te da una liga al instante, o
+       • GitHub Pages — subes el repo y activas Pages.
+  3. Mándale la liga por WhatsApp. La abre en su cel. 💌
+
+OPCIÓN B — Local
+  • Abrir index.html directo en el navegador NO carga las
+    fotos (por seguridad del navegador). Si quieres probar
+    en tu compu, abre una terminal en esta carpeta y corre:
+        python3 -m http.server
+    luego entra a  http://localhost:8000
+
+NOTA: la página usa fuentes y librerías en línea, así que
+para verla necesita internet. El panel de "Tweaks" no le
+aparecerá a ella; es solo del editor.
+
+Con cariño,
+— Maurelio, cara de ratón 🐭
